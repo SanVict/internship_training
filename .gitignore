@@ -1,0 +1,11 @@
+# Object files
+*.o
+
+# Executable
+stream_manager_out
+
+# Logs
+*.log
+
+# VS Code settings
+*.vscode
